@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/bozenya/CLionProjects/vulkan_project_first/cmake-build-debug",
+  "command": "/usr/bin/c++ -DGLFW_INCLUDE_VULKAN -DVULKAN_HPP_NO_STRUCT_CONSTRUCTORS -isystem /usr/include/SDL2 -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles/vulkan_project_first.dir/src/main.cpp.o -c /home/bozenya/CLionProjects/vulkan_project_first/src/main.cpp",
+  "file": "/home/bozenya/CLionProjects/vulkan_project_first/src/main.cpp",
+  "output": "/home/bozenya/CLionProjects/vulkan_project_first/cmake-build-debug/CMakeFiles/vulkan_project_first.dir/src/main.cpp.o"
+}
+]
